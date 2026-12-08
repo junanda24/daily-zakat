@@ -1,0 +1,22 @@
+name: daily_zakat
+description: >-
+  Pure-Dart Indonesian zakat engine: maal, profession, trade, agriculture,
+  livestock (goat, cattle, camel tier tables), fitrah and fidyah. Zero
+  dependencies, offline, no API key.
+version: 0.1.0
+homepage: https://github.com/junanda24/daily-zakat
+repository: https://github.com/junanda24/daily-zakat
+issue_tracker: https://github.com/junanda24/daily-zakat/issues
+topics:
+  - zakat
+  - islamic
+  - indonesia
+  - finance
+  - baznas
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
